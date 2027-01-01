@@ -1,7 +1,7 @@
 # ia-agentes-saved-lessons
 
 Skill para o [Codex](https://developers.openai.com/codex) com lições de **agentes de IA, LLM apps, MCP, skills de agente, automações e mídia com IA**,
-destiladas dos 151 posts da coleção IA e agentes (143 com ensinamentos aproveitáveis) salvos no Instagram de @thalescalgarotto.
+destiladas dos 154 posts da coleção IA e agentes (146 com ensinamentos aproveitáveis) salvos no Instagram de @thalescalgarotto. Atualizada em 2027-01-01.
 
 ## Instalar
 

@@ -1,6 +1,6 @@
 # Fontes e lições por post — IA e agentes
 
-Destilado dos 151 posts da coleção **IA e agentes** dos salvos do Instagram de @thalescalgarotto (organizada em 2026-12-20). Resumos com palavras próprias; alegações de marketing marcadas como alegação do post; links levam aos originais.
+Destilado dos 154 posts da coleção **IA e agentes** dos salvos do Instagram de @thalescalgarotto (organizada em 2026-12-20, atualizada em 2027-01-01). Resumos com palavras próprias; alegações de marketing marcadas como alegação do post; links levam aos originais.
 
 ## @selemen.ia — Diagrama de arquitetura a partir de uma frase (stack-diagram)
 - Fonte: https://www.instagram.com/reel/DhDfZZFAnVU/
@@ -1421,3 +1421,21 @@ Destilado dos 151 posts da coleção **IA e agentes** dos salvos do Instagram de
   - Mapa função → ferramenta citada: nome da marca: Namelix; e-mail marketing: MailerLite; redes sociais: Buffer; design: Canva; reuniões (notas/transcrição): tl;dv; animações: Animaker; logo: Looka; chat de IA: ChatGPT; automação: Zapier; agendamento: Calendly; gestão: Notion; site: Durable AI; design de app: Uizard; edição de áudio/vídeo: Descript; edição de vídeo: Runway; voz de IA: ElevenLabs; copywriting: Copy.ai; apresentações: Tome; landing pages: Unbounce.
   - Lição transferível: antes de pagar qualquer SaaS, mapeie as funções mínimas do negócio (nome, site, captura, e-mail, agendamento, gestão, conteúdo) e cubra cada uma com a opção gratuita mais simples; só migre para plano pago quando um limite concreto (contatos, envios, marca d'água, colaboração) travar a operação.
   - Anti-padrão: adotar 19 ferramentas de uma vez; comece pelas que destravam venda e atendimento, e centralize o restante (ex.: Notion como hub) para não fragmentar dados.
+
+## @pablomedinabr — 5 repos grátis com Claude (salvo em dez/2026, incorporado em 2027-01-01)
+- Fonte: https://www.instagram.com/reel/DhS55_tp6Sd/
+- Ensinamentos:
+  - Pipeline de vídeo com repos/skills instaláveis via Claude Code: pesquisa de assunto (last30days), engenharia reversa de vídeo (rea-video), animação por texto (HyperFrames), correção de design com cara de IA (Impeccable, do pbakaus — cortou 6 tamanhos de fonte para 3 no exemplo dele) e roteiro (Content Principles).
+  - Estrelas e "grátis" citados no post são alegação do post: inspecione cada repositório/skill antes de instalar e verifique licença, manutenção e custo atuais.
+
+## @igao.ia — Claude dentro da Alexa / Echo Dot Assist (salvo em dez/2026, incorporado em 2027-01-01)
+- Fonte: https://www.instagram.com/reel/DhSq7xjA6qa/
+- Ensinamentos:
+  - Echo Dot Assist troca o cérebro da Alexa por Claude/ChatGPT num Echo Dot antigo, corta a conversa com a Amazon e integra com Home Assistant.
+  - Custos/riscos do post: Echo Dot de 2ª geração, desbloqueio manual, Linux, chave paga do Claude e risco de inutilizar o aparelho. Tratar como projeto de bancada em aparelho descartável.
+
+## @maestrosdaiahub — jcode (salvo em dez/2026, incorporado em 2027-01-01)
+- Fonte: https://www.instagram.com/reel/DhLPoD9y8sd/
+- Ensinamentos:
+  - jcode é um agente de código open-source apoiado pela YC, posicionado por leveza e velocidade de abertura.
+  - Números citados (abre em ~19 ms, ~3 MB de RAM por sessão extra, 22 mil+ estrelas) são do teste do próprio projeto — alegação, não benchmark independente. Meça na sua carga antes de trocar de agente.

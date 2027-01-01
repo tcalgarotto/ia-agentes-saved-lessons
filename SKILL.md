@@ -7,8 +7,8 @@ metadata:
 
 # IA e agentes — lições dos salvos
 
-Destilado dos **151 posts** da coleção **IA e agentes** dos salvos do Instagram de @thalescalgarotto (organizada em 2026-12-20): **143 com
-ensinamentos aproveitáveis**, 8 só notícia/meme/vitrine. O detalhamento post a post, com fontes, está em
+Destilado dos **154 posts** da coleção **IA e agentes** dos salvos do Instagram de @thalescalgarotto (organizada em 2026-12-20, atualizada em
+2027-01-01): **146 com ensinamentos aproveitáveis**, 8 só notícia/meme/vitrine. O detalhamento post a post, com fontes, está em
 [references/fontes-e-licoes.md](references/fontes-e-licoes.md) — consulte para o porquê, números e exemplos de cada regra. Alegações dos posts (preço,
 benchmark, estrelas, "grátis", "10x") são **alegações**: verifique preço, limite, licença e disponibilidade atuais antes de adotar qualquer ferramenta
 citada aqui.
@@ -87,6 +87,14 @@ citada aqui.
 - **Chat com histórico editável (Rewind):** tabelas `sessions` + `transcripts` com flag `tombstone`; editar mensagem antiga marca ela e as seguintes
   (incl. tool calls) e o contexto passa a ser só `WHERE tombstone=false`. Tela ≠ contexto. Rewind não desfaz efeito colateral de ferramenta já
   executada — isso é lógica de produto separada.
+
+- **Agente de código leve é alegação a medir (jcode, @maestrosdaiahub):** agente open-source apoiado pela YC, com números do próprio projeto
+  (abre em ~19 ms, ~3 MB de RAM por sessão extra, 22 mil+ estrelas — alegações, não benchmark independente). Antes de adotar: inspecione o
+  repositório, licença e manutenção, e meça latência/memória na sua carga real contra o agente atual.
+- **Pipeline de vídeo por repos/skills instaláveis (@pablomedinabr):** compor o fluxo de peças nomeadas — pesquisa de assunto (last30days),
+  engenharia reversa de vídeo de referência (rea-video), animação por texto (HyperFrames), correção de design com cara de IA (Impeccable, do
+  pbakaus; no exemplo, cortou 6 tamanhos de fonte para 3) e roteiro (Content Principles). Estrelas/"grátis" citados no post são alegação:
+  inspecione cada repo/skill antes de instalar e verifique licença e custo atual.
 
 ## Contexto, memória e RAG
 
@@ -185,6 +193,11 @@ citada aqui.
   percebida; ação destrutiva/irreversível espera o comando completo.
 
 ## Automação de negócio, suporte e prospecção
+
+- **Assistente de voz com cérebro trocado (Echo Dot Assist, @igao.ia):** trocar o cérebro da Alexa por Claude/ChatGPT num Echo Dot antigo,
+  cortando a conversa com a Amazon e integrando com Home Assistant. Custos/riscos relatados: Echo Dot de 2ª geração, desbloqueio manual,
+  Linux, chave paga do modelo e risco de inutilizar o aparelho. É projeto de bancada: só em aparelho descartável, com rollback pensado e
+  custo de API medido — não é automação doméstica pronta para a família.
 
 - **Suporte por regras, sem workflow complexo:** papel claro, lista fechada de tarefas permitidas, regra explícita para ação sensível (reembolso só
   dentro das regras), escalar para outro agente o que não é do seu tipo (erro de plataforma). Relato de autor sem métrica: desenhe e meça você.
